@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "dynatrace-mcp-manager",
+  "version": "1.0.0",
+  "description": "Manage and utilize user-configured Dynatrace MCP connections.",
+  "author": {
+    "name": "Ryan Ho"
+  },
+  "keywords": [
+    "dynatrace",
+    "mcp",
+    "observability"
+  ]
+}
